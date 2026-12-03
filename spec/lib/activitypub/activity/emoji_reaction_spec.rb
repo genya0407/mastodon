@@ -18,7 +18,7 @@ RSpec.describe 'emoji reaction' do # rubocop:disable RSpec/DescribeClass
   end
 
   before do
-    stub_request(:get, 'http://example.com/emoji.png').to_return(body: Rails.root.join('spec', 'fixtures', 'files', 'emojo.png').read)
+    stub_request(:get, 'http://example.com/emoji.png').to_return(body: file_fixture('emojo.png').read)
   end
 
   describe '#perform' do
